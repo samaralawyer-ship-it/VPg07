@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+data/
+.cache/
+*.safetensors
+*.html
+*_files/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+pytest-of-*/
+.DS_Store

@@ -1,0 +1,8 @@
+haystack-ai>=3.0
+docling>=2.0
+aiogram>=3.20
+aiohttp-socks>=0.10
+pinecone>=6
+httpx>=0.27
+python-dotenv>=1.0
+pytest>=8.0
